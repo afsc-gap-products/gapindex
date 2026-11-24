@@ -20,8 +20,8 @@ calc_biomass_stratum <- function(gapdata = NULL,
   ## Input check
   if (lifecycle::is_present(racebase_tables)) {
     lifecycle::deprecate_warn("3.0.0", 
-                              "get_data(racebase_tables)", 
-                              "get_data(gapdata)")
+                              "calc_biomass_stratum(racebase_tables)", 
+                              "calc_biomass_stratum(gapdata)")
 
     gapdata <- racebase_tables
   }
