@@ -1,0 +1,35 @@
+---
+name: Bug Report
+about: Report an issue with existing functionality
+title: "[BUG] "
+labels: bug
+---
+  
+  ## Description
+  Describe the problem.
+
+## Expected Behavior
+What should happen?
+  
+  ## Actual Behavior
+  What happened instead?
+  
+  ## Steps to Reproduce
+  1.
+2.
+3.
+
+## Reproducible Example
+Provide the smallest code example that reproduces the problem.
+
+## Error Message
+Include relevant error messages.
+
+## Environment
+- R version:
+  - Operating system:
+  - Package versions:
+  - Repository version:
+  
+  ## Additional Information
+  Include supporting context.
