@@ -31,6 +31,7 @@ results.
 ## Examples
 
 ``` r
+if (FALSE) { # \dontrun{
  testdata <- gapindex::get_data(
   year_set = c(1996, 1999),
   survey_set = c("GOA", "AI", "EBS", "NBS", "BSS")[1],
@@ -39,10 +40,7 @@ results.
   abundance_haul = c("Y", "N")[1],
   pull_lengths = TRUE
 )
-#> Warning: Selecting ‘env’ backend. Secrets are stored in environment variables
-#> Error in b_env_list(self, private, service, keyring): 'service' is required for 'env' backend.
 testcpue <- gapindex::calc_cpue(gapdata = testdata)
-#> Error: object 'testdata' not found
 run_bootstraps(nboot = 5, gapdata = testdata, gapcpue = testcpue)
-#> Error: object 'testcpue' not found
+} # }
 ```

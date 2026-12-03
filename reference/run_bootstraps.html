@@ -83,7 +83,8 @@
 
     <div class="section level2">
     <h2 id="ref-examples">Examples<a class="anchor" aria-label="anchor" href="#ref-examples"></a></h2>
-    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span> <span class="va">testdata</span> <span class="op">&lt;-</span> <span class="fu">gapindex</span><span class="fu">::</span><span class="fu"><a href="get_data.html">get_data</a></span><span class="op">(</span></span></span>
+    <div class="sourceCode"><pre class="sourceCode r"><code><span class="r-in"><span><span class="kw">if</span> <span class="op">(</span><span class="cn">FALSE</span><span class="op">)</span> <span class="op">{</span> <span class="co"># \dontrun{</span></span></span>
+<span class="r-in"><span> <span class="va">testdata</span> <span class="op">&lt;-</span> <span class="fu">gapindex</span><span class="fu">::</span><span class="fu"><a href="get_data.html">get_data</a></span><span class="op">(</span></span></span>
 <span class="r-in"><span>  year_set <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">1996</span>, <span class="fl">1999</span><span class="op">)</span>,</span></span>
 <span class="r-in"><span>  survey_set <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"GOA"</span>, <span class="st">"AI"</span>, <span class="st">"EBS"</span>, <span class="st">"NBS"</span>, <span class="st">"BSS"</span><span class="op">)</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span>,</span></span>
 <span class="r-in"><span>  spp_codes <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="fl">21740</span>, <span class="fl">30060</span>, <span class="fl">10110</span><span class="op">)</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span>,</span></span>
@@ -91,12 +92,10 @@
 <span class="r-in"><span>  abundance_haul <span class="op">=</span> <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Y"</span>, <span class="st">"N"</span><span class="op">)</span><span class="op">[</span><span class="fl">1</span><span class="op">]</span>,</span></span>
 <span class="r-in"><span>  pull_lengths <span class="op">=</span> <span class="cn">TRUE</span></span></span>
 <span class="r-in"><span><span class="op">)</span></span></span>
-<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>Selecting ‘env’ backend. Secrets are stored in environment variables</span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error in b_env_list(self, private, service, keyring):</span> 'service' is required for 'env' backend.</span>
 <span class="r-in"><span><span class="va">testcpue</span> <span class="op">&lt;-</span> <span class="fu">gapindex</span><span class="fu">::</span><span class="fu"><a href="calc_cpue.html">calc_cpue</a></span><span class="op">(</span>gapdata <span class="op">=</span> <span class="va">testdata</span><span class="op">)</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'testdata' not found</span>
 <span class="r-in"><span><span class="fu">run_bootstraps</span><span class="op">(</span>nboot <span class="op">=</span> <span class="fl">5</span>, gapdata <span class="op">=</span> <span class="va">testdata</span>, gapcpue <span class="op">=</span> <span class="va">testcpue</span><span class="op">)</span></span></span>
-<span class="r-err co"><span class="r-pr">#&gt;</span> <span class="error">Error:</span> object 'testcpue' not found</span>
+<span class="r-in"><span><span class="op">}</span> <span class="co"># }</span></span></span>
+<span class="r-in"><span></span></span>
 </code></pre></div>
     </div>
   </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>

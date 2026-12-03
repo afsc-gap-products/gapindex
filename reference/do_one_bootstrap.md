@@ -40,6 +40,7 @@ want to do of the data).
 ## Examples
 
 ``` r
+if (FALSE) { # \dontrun{
 testdata <- gapindex::get_data(
   year_set = c(1996, 1999),
   survey_set = c("GOA", "AI", "EBS", "NBS", "BSS")[1],
@@ -48,19 +49,15 @@ testdata <- gapindex::get_data(
   abundance_haul = c("Y", "N")[1],
   pull_lengths = TRUE
 )
-#> Warning: Selecting ‘env’ backend. Secrets are stored in environment variables
-#> Error in b_env_list(self, private, service, keyring): 'service' is required for 'env' backend.
 testcpue <- gapindex::calc_cpue(gapdata = testdata)
-#> Error: object 'testdata' not found
 
 x1 <- do_one_bootstrap(boot = 1, gapdata = testdata, gapcpue = testcpue)
-#> Error: object 'testcpue' not found
 x2 <- do_one_bootstrap(boot = 2, gapdata = testdata, gapcpue = testcpue)
-#> Error: object 'testcpue' not found
 
 #library(ggplot2)
 #ggplot(testcpue, aes(x = factor(YEAR), y = CPUE_KGKM2)) +
 #   geom_jitter(width = 0.05, height = 0.00001) +
 #   geom_jitter(data = x1$cpue, width = 0.05, color = "blue", alpha = 0.2) +
 #   geom_jitter(data = x2$cpue, width = 0.05, color = "red", alpha = 0.2)
+} # }
 ```
