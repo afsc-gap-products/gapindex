@@ -8,6 +8,7 @@
 #' @export
 #'
 #' @examples
+#' \dontrun{
 #'  testdata <- gapindex::get_data(
 #'   year_set = c(1996, 1999),
 #'   survey_set = c("GOA", "AI", "EBS", "NBS", "BSS")[1],
@@ -18,6 +19,8 @@
 #' )
 #' testcpue <- gapindex::calc_cpue(gapdata = testdata)
 #' run_bootstraps(nboot = 5, gapdata = testdata, gapcpue = testcpue)
+#' }
+#' 
 run_bootstraps <- function(nboot = 5, gapdata, gapcpue) {
   res <- lapply(seq_len(nboot), do_one_bootstrap,
                 gapdata = gapdata,
