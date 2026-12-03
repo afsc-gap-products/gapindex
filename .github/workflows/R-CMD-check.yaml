@@ -35,7 +35,7 @@ jobs:
           http-user-agent: ${{ matrix.config.http-user-agent }}
           use-public-rspm: true
 
-      - uses: r-lib/actions/setup-r-dependencies@v2 # Reads your package's DESCRIPTION file and installs all required dependencies, plus the rcmdcheck package.
+      - uses: r-lib/actions/setup-r-dependencies@v2 ## Reads your package's DESCRIPTION file and installs all required dependencies, plus the rcmdcheck package.
         with:
           extra-packages: any::rcmdcheck
           needs: check
