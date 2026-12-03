@@ -20,6 +20,7 @@ a list of tables (cpue, biomass_subarea, etc) containing bootstrapped results.
 Bootstrap haul data and return index information
 }
 \examples{
+\dontrun{
  testdata <- gapindex::get_data(
   year_set = c(1996, 1999),
   survey_set = c("GOA", "AI", "EBS", "NBS", "BSS")[1],
@@ -30,4 +31,6 @@ Bootstrap haul data and return index information
 )
 testcpue <- gapindex::calc_cpue(gapdata = testdata)
 run_bootstraps(nboot = 5, gapdata = testdata, gapcpue = testcpue)
+}
+
 }

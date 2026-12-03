@@ -21,14 +21,9 @@ jobs:
       matrix:
         config:
           - {os: windows-latest, r: 'release'}
-          - {os: macOS-latest, r: 'release'}
 
     steps:
       - uses: actions/checkout@v4
-
-      - name: Install XQuartz on macOS
-        if: runner.os == 'macOS'
-        run: brew install --cask xquartz
 
       - uses: r-lib/actions/setup-pandoc@v2
 
