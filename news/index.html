@@ -51,11 +51,36 @@
     </div>
 
     <div class="section level2">
-<h2 class="pkg-version" data-toc-text="2.2.0" id="gapindex-220">gapindex 2.2.0<a class="anchor" aria-label="anchor" href="#gapindex-220"></a></h2>
-<ul><li>Modified the get_connected() function to specify the user to enter AFSC Oracle database credentials, per issue #45. Also added functionality for integrating the keyring R package to input credentials, per commit 3f9e0b3aaace9c377130762f76fadddd6acfcfd6. Also added check to make sure user has access to the relevant tables in the RACEBASE and RACE_DATA schemata and an error message to contact nmfs.afsc.gap.metadata@@noaa.gov, per commit 1505097.</li>
-<li>added <code>taxonomic_source</code> argument to the get_data() function to allow users to toggle between using RACEBASE vs GAP_PRODUCTS for taxonomic information, per commit 9544050558c060db33579c0fc76aecf9af5ab12b. Defaults to RACEBASE.SPECIES.</li>
+<h2 class="pkg-version" data-toc-text="3.1.0" id="gapindex-v310-november-2026">gapindex v3.1.0 (November 2026)<a class="anchor" aria-label="anchor" href="#gapindex-v310-november-2026"></a></h2>
+<ul><li>Added functions for bootstrapping haul data by @MargaretSiple-NOAA in #72</li>
+<li>Extended functionality to connect to Oracle via DBI as well as RODBC in #73</li>
+<li>Integration of GAP_TAXONOMY tables into the get_data() function in #74</li>
+<li>Added warning message in get_connected() to warn user if their password will need to be changed soon.</li>
+<li>Added warning message in get_connected() if the user’s account is blocked and some resources on how to get their account unblocked.</li>
 </ul></div>
-  </main></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="3.0.3" id="gapindex-v303-september-19-2025">gapindex v3.0.3 (September 19, 2025)<a class="anchor" aria-label="anchor" href="#gapindex-v303-september-19-2025"></a></h2>
+<ul><li>purge temp tables from recycle bin (#63) by @zoyafuso-NOAA in #67</li>
+<li>Fix subarea aggregations to pull by @zoyafuso-NOAA in #70</li>
+</ul></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="3.0.2" id="gapindex-v302-november-27-2024">gapindex v3.0.2 (November 27, 2024)<a class="anchor" aria-label="anchor" href="#gapindex-v302-november-27-2024"></a></h2>
+<ul><li>Update DESCRIPTION by @zoyafuso-NOAA to properly account for version change in #66. Still only applies to ModSquad folks.</li>
+</ul></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="3.0.1" id="gapindex-v301-november-27-2024">gapindex v3.0.1 (November 27, 2024)<a class="anchor" aria-label="anchor" href="#gapindex-v301-november-27-2024"></a></h2>
+<ul><li>Update calc_biomass_stratum.R by @EmilyMarkowitz-NOAA in #64</li>
+<li>fixing bug that wasn’t sweeping all missing lengths by @zoyafuso-NOAA in #65</li>
+<li>Only affects those using gapindex to produce age CPUE data inputs for ModSquad</li>
+</ul></div>
+    <div class="section level2">
+<h2 class="pkg-version" data-toc-text="3.0.0" id="gapindex-v300-october-30-2024">gapindex v3.0.0 (October 30, 2024)<a class="anchor" aria-label="anchor" href="#gapindex-v300-october-30-2024"></a></h2>
+<ul><li>Modified where species_codes are pulled for production by @zoyafuso-NOAA in #56</li>
+<li>Using R package datatable as engine for table manipulations by @zoyafuso-NOAA in #61</li>
+<li>Argument names have been modified to be more consistent across functions.</li>
+</ul></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">
