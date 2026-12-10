@@ -1,4 +1,28 @@
-# gapindex 2.2.0
+# gapindex v3.1.0 (November 2026)
 
-* Modified the get_connected() function to specify the user to enter AFSC Oracle database credentials, per issue #45. Also added functionality for integrating the keyring R package to input credentials, per commit 3f9e0b3aaace9c377130762f76fadddd6acfcfd6. Also added check to make sure user has access to the relevant tables in the RACEBASE and RACE_DATA schemata and an error message to contact nmfs.afsc.gap.metadata@@noaa.gov, per commit 1505097. 
-* added `taxonomic_source` argument to the get_data() function to allow users to toggle between using RACEBASE vs GAP_PRODUCTS for taxonomic information, per commit 9544050558c060db33579c0fc76aecf9af5ab12b. Defaults to RACEBASE.SPECIES.
+* Added functions for bootstrapping haul data by @MargaretSiple-NOAA in #72
+* Extended functionality to connect to Oracle via DBI as well as RODBC in #73
+* Integration of GAP_TAXONOMY tables into the get_data() function in #74
+* Added warning message in get_connected() to warn user if their password will need to be changed soon.
+* Added warning message in get_connected() if the user's account is blocked and some resources on how to get their account unblocked.
+
+# gapindex v3.0.3 (September 19, 2025)
+
+* purge temp tables from recycle bin (#63) by @zoyafuso-NOAA in #67
+* Fix subarea aggregations to pull by @zoyafuso-NOAA in #70
+
+# gapindex v3.0.2 (November 27, 2024)
+
+* Update DESCRIPTION by @zoyafuso-NOAA to properly account for version change in #66. Still only applies to ModSquad folks.
+
+# gapindex v3.0.1 (November 27, 2024)
+
+* Update calc_biomass_stratum.R by @EmilyMarkowitz-NOAA in #64
+* fixing bug that wasn't sweeping all missing lengths by @zoyafuso-NOAA in #65
+* Only affects those using gapindex to produce age CPUE data inputs for ModSquad
+
+# gapindex v3.0.0 (October 30, 2024)
+
+* Modified where species_codes are pulled for production by @zoyafuso-NOAA in #56
+* Using R package datatable as engine for table manipulations by @zoyafuso-NOAA in #61
+* Argument names have been modified to be more consistent across functions.
